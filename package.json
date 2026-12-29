@@ -62,7 +62,7 @@
     "jsdom": "^26.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "tsreport-core": "1.1.0",
+    "tsreport-core": "1.2.0",
     "tsreport-sdk": "1.0.0",
     "tsup": "^8.4.0",
     "typescript": "^5.7.0",
