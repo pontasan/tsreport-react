@@ -1,6 +1,6 @@
 {
   "name": "tsreport-react",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "React components for rendering multi-page report previews in the browser with tsreport-core",
   "homepage": "https://github.com/pontasan/tsreport-react#readme",
   "bugs": {
